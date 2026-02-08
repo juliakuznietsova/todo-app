@@ -21,7 +21,7 @@ export default function TodoInput({ onAdd }: { onAdd: (task: string) => void }) 
                     }
                 }}
             />
-            <button onClick={handleAddTask}>Add Task</button>
+            <button disabled={task.trim() === ""} onClick={handleAddTask}>Add Task</button>
         </>
     )
 }
